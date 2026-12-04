@@ -19,38 +19,35 @@ This sample demonstrates how to perform filtering operations in the Syncfusion [
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- Visual Studio 2022 (17.14 or later) / Visual Studio 2026, or Visual Studio Code
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+
+The sample is a Blazor Web App using the Interactive Server render mode and the `Syncfusion.Blazor.Grid` and `Syncfusion.Blazor.Themes` NuGet packages (version 35.2.15). The theme stylesheet and grid script are loaded from the NuGet static web assets in `Components/App.razor`.
 
 ## How to Run the Project
 
-**Visual Studio 2022**
+**Visual Studio**
 
 1. Clone or download the repository.
-2. Open the solution file `FilteringWithCustomAdaptor.sln`.
-3. Restore all NuGet packages.
-4. Set the `FilteringWithCustomAdaptor` project as the startup project if required.
-5. Build the solution.
-6. Run the project using `Ctrl+F5`.
+2. Open the solution file `FilteringWithCustomAdaptor.slnx`.
+3. Restore all NuGet packages and build the solution.
+4. Run the project using `Ctrl+F5`.
 
-**Visual Studio Code**
-
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+**Visual Studio Code / .NET CLI**
 
 ```bash
-cd FilteringWithCustomAdaptor/FilteringWithCustomAdaptor
 dotnet restore
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+Open the local URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
-- `FilteringWithCustomAdaptor/FilteringWithCustomAdaptor/Pages/Index.razor` — contains the `SfGrid` implementation, `SfDataManager` configuration, `Order` model, sample data generation, and the `CustomAdaptor` implementation.
-- `FilteringWithCustomAdaptor/FilteringWithCustomAdaptor/Data/` — contains supporting data-related files used by the Blazor application.
+- `Components/Pages/Home.razor` — contains the `SfGrid` implementation, `SfDataManager` configuration, `Order` model, sample data generation, and the `CustomAdaptor` implementation.
+- `Components/App.razor` — root component with the theme stylesheet and script references.
+- `Data/` — contains the weather forecast service used by the Fetch data page.
+- `Program.cs` — registers Razor components, interactive server rendering, and `AddSyncfusionBlazor()`.
 
 ## Support and Feedback
 
